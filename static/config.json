@@ -1,0 +1,20 @@
+{
+  "APP_BASE_URL": "https://teveo.premiumtesh.nat.cu",
+  "API_DATA_PREFIX": "/api-data",
+  "API_IDENTITY_PREFIX": "/api-identity",
+  "LOGO_PREFIX": "",
+  "SERVER_DATE_FORMAT": "YYYY-MM-DDTHH:mm:ss",
+  "APP_HEALTH_URL": "/health",
+  "AUTH_ENDPOINTS": {
+    "endpoints": {
+      "authorization": "https://premiumtesh.com/identity/connect/authorize",
+      "token": "https://premiumtesh.com/identity/connect/token",
+      "userInfo": "https://premiumtesh.com/identity/connect/userinfo",
+      "logout": "https://premiumtesh.com/identity/connect/endsession"
+    },
+    "logoutRedirectUri": "https://teveo.premiumtesh.nat.cu/signed-out"
+  },
+  "APP_IMAGE_URL": "/files/images/",
+  "APP_AUDIO_URL": "/files/audios/",
+  "APP_VIDEO_URL": "/files/videos/"
+}
